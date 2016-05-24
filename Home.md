@@ -41,31 +41,31 @@ Note: For testing purposes, we’ll provide you with the codes for free.
 ## 2.	Admin View: 
 Note: This view has been made for all the lecturers at NUST
 In this view you’ll be able to:
-o)	Award Coins to one of your students at NUST.
-p)	See your balance on your homepage.
-q)	If your balance is insufficient to perform a, b or c, you can recharge your account using a special code. You can buy it from the exchange booth at your department at NUST. By this recharge method, the university will give you funds for providing students with an incentive.
+* Award Coins to one of your students at NUST.
+* See your balance on your homepage.
+* If your balance is insufficient to perform a, b or c, you can recharge your account using a special code. You can buy it from the exchange booth at your department at NUST. By this recharge method, the university will give you funds for providing students with an incentive.
 Note: For testing purposes, we’ll provide you with the codes for free.
-r)	You’ll be able to look at “About us” and “FAQs” page while you’re logged in as well as when you’re not logged in.
-s)	You’ll be able to edit your Profile. You can change your first or last name as well as your password on the “Profile” page. You’ll have to enter your old password as well the new password you’d like to change it to. The update button will only work if you’ve entered the correct old password. This protects you from someone else changing your password if you forgot to logout and the session hasn’t expired yet.
-t)	You can rate the website out of 10. You can do this on your profile Page. When you press logout, you’re given an option to rate before logging out.
-u)	You can view the top 2 frequent users of NUCoins on your homepage. 
-v)	You can also see the Average Rating of the website as well as the number of people who rated the website on your home page.
-w)	You can also see your recent Transactions on your homepage which will involve Recharging as well as sending NUCoins.
-x)	On clicking “Transaction Details” button on the homepage, you can see all the transactions you’ve done.
+* You’ll be able to look at “About us” and “FAQs” page while you’re logged in as well as when you’re not logged in.
+* You’ll be able to edit your Profile. You can change your first or last name as well as your password on the “Profile” page. You’ll have to enter your old password as well the new password you’d like to change it to. The update button will only work if you’ve entered the correct old password. This protects you from someone else changing your password if you forgot to logout and the session hasn’t expired yet.
+* You can rate the website out of 10. You can do this on your profile Page. When you press logout, you’re given an option to rate before logging out.
+* You can view the top 2 frequent users of NUCoins on your homepage. 
+* You can also see the Average Rating of the website as well as the number of people who rated the website on your home page.
+* You can also see your recent Transactions on your homepage which will involve Recharging as well as sending NUCoins.
+* On clicking “Transaction Details” button on the homepage, you can see all the transactions you’ve done.
 
 
 ## 3.	Vendor View: 
 In this view you’ll be able to:
-a)	Receive Coins from NUSTIAN students for your products.
-b)	If you have lots of NUCoins in your account and you wish to get them converted into Cash, you can withdraw any amount you like provided that it doesn’t exceed your existing balance. You can do this on the Withdrawal page. You’ll be asked to enter your password as well the name of the beneficiary. You yourself could be the beneficiary or you could make the receipt on someone else’s name. You can use that receipt to get Cash from any exchange booth at NUST.
+* Receive Coins from NUSTIAN students for your products.
+* If you have lots of NUCoins in your account and you wish to get them converted into Cash, you can withdraw any amount you like provided that it doesn’t exceed your existing balance. You can do this on the Withdrawal page. You’ll be asked to enter your password as well the name of the beneficiary. You yourself could be the beneficiary or you could make the receipt on someone else’s name. You can use that receipt to get Cash from any exchange booth at NUST.
 Note: You won’t be provided with any cash since this system hasn’t been deployed yet.
-c)	See your balance on your homepage.
+* See your balance on your homepage.
 Note: For testing purposes, we’ll provide you with the codes for free.
-d)	You’ll be able to look at “About us” and “FAQs” page while you’re logged in as well as when you’re not logged in.
-e)	You’ll be able to edit your Profile. You can change your first or last name as well as your password on the “Profile” page. You’ll have to enter your old password as well the new password you’d like to change it to. The update button will only work if you’ve entered the correct old password. This protects you from someone else changing your password if you forgot to logout and the session hasn’t expired yet.
-f)	You can rate the website out of 10. You can do this on your profile Page. When you press logout, you’re given an option to rate before logging out.
-g)	You can also see your recent Transactions on your homepage which will involve Withdrawal as well as receiving NUCoins.
-h)	On clicking “Transaction Details” button on the homepage, you can see all the transactions you’ve done.
+* You’ll be able to look at “About us” and “FAQs” page while you’re logged in as well as when you’re not logged in.
+* You’ll be able to edit your Profile. You can change your first or last name as well as your password on the “Profile” page. You’ll have to enter your old password as well the new password you’d like to change it to. The update button will only work if you’ve entered the correct old password. This protects you from someone else changing your password if you forgot to logout and the session hasn’t expired yet.
+* You can rate the website out of 10. You can do this on your profile Page. When you press logout, you’re given an option to rate before logging out.
+* You can also see your recent Transactions on your homepage which will involve Withdrawal as well as receiving NUCoins.
+* On clicking “Transaction Details” button on the homepage, you can see all the transactions you’ve done.
 
      
 
