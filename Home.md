@@ -69,12 +69,12 @@ Note: For testing purposes, we’ll provide you with the codes for free.
 
      
 
-**## # ## Transaction Rules**
+##**Transaction Rules**
 
 ### Following are valid transactions:
-•	Student ->Student (Student to Student)
-•	Admin ->Student (Admin to Student)
-•	Student->Vendor (Student to Vendor)
+1. Student -> Student (Student to Student)
+2. Admin -> Student (Admin to Student)
+3. Student-> Vendor (Student to Vendor)
 
 
  Pages 
