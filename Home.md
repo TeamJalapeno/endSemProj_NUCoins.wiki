@@ -24,19 +24,19 @@ In this view you’ll be able to:
 * Send coins to a Vendor at NUST. This is only for purchasing an item from the cafeteria/shop.
 * You can receive NUCoins from an admin or a student. 
 * Buy a ticket of one of the upcoming events being shown on the “Events” Page. NUCoins will be transferred to the society/event representative and you’ll get a receipt as a proof. It will also show up in your transaction history. You can show the take a picture of that record and show it to the concerned person before entering in the event. (as a part of ticket check)
-e)	If you have lots of NUCoins in your account and you wish to get them converted into Cash, you can withdraw any amount you like provided that it doesn’t exceed your existing balance. You can do this on the Withdrawal page. You’ll be asked to enter your password as well the name of the beneficiary. You yourself could be the beneficiary or you could make the receipt on someone else’s name. You can use that receipt to get Cash from any exchange booth at NUST.
+* If you have lots of NUCoins in your account and you wish to get them converted into Cash, you can withdraw any amount you like provided that it doesn’t exceed your existing balance. You can do this on the Withdrawal page. You’ll be asked to enter your password as well the name of the beneficiary. You yourself could be the beneficiary or you could make the receipt on someone else’s name. You can use that receipt to get Cash from any exchange booth at NUST.
 Note: You won’t be provided with any cash since this system hasn’t been deployed yet.
 
-f)	 Past events will get deleted on pressing “update events” button on the events page.
-g)	See your balance on your homepage.
-h)	If your balance is insufficient to perform a, b or c, you can recharge your account using a special code. You can buy it from the exchange booth at your department at NUST. You can buy codes worth 300PKR to 1500PKR. 
+* Past events will get deleted on pressing “update events” button on the events page.
+* See your balance on your homepage.
+* If your balance is insufficient to perform a, b or c, you can recharge your account using a special code. You can buy it from the exchange booth at your department at NUST. You can buy codes worth 300PKR to 1500PKR. 
 Note: For testing purposes, we’ll provide you with the codes for free.
-i)	You’ll be able to look at “About us” and “FAQs” page while you’re logged in as well as when you’re not logged in.
-j)	You’ll be able to edit your Profile. You can change your first or last name as well as your password on the “Profile” page. You’ll have to enter your old password as well the new password you’d like to change it to. The update button will only work if you’ve entered the correct old password. This protects you from someone else changing your password if you forgot to logout and the session hasn’t expired yet.
-k)	You can rate the website out of 10. You can do this on your profile Page. When you press logout, you’re given an option to rate before logging out.
-l)	You can see recent events on your homepage.
-m)	You can also see your recent Transactions on your homepage which will involve Recharging, withdrawal, receiving as well as sending NUCoins.
-n)	On clicking “Transaction Details” button on the homepage, you can see all the transactions you’ve done.
+* You’ll be able to look at “About us” and “FAQs” page while you’re logged in as well as when you’re not logged in.
+* You’ll be able to edit your Profile. You can change your first or last name as well as your password on the “Profile” page. You’ll have to enter your old password as well the new password you’d like to change it to. The update button will only work if you’ve entered the correct old password. This protects you from someone else changing your password if you forgot to logout and the session hasn’t expired yet.
+* You can rate the website out of 10. You can do this on your profile Page. When you press logout, you’re given an option to rate before logging out.
+* You can see recent events on your homepage.
+* You can also see your recent Transactions on your homepage which will involve Recharging, withdrawal, receiving as well as sending NUCoins.
+* On clicking “Transaction Details” button on the homepage, you can see all the transactions you’ve done.
 
 ## 2.	Admin View: 
 Note: This view has been made for all the lecturers at NUST
