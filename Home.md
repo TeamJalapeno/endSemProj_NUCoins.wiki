@@ -84,7 +84,7 @@ Note: For testing purposes, we’ll provide you with the codes for free.
 * Withdrawal Page: You can withdraw a minimum of 10PKR (1PKR =NUC) by filling a small form that includes your password, amount, name of beneficiary.
 * Homepage  
 
-## 1. Student View
+### 1. Student View
 * Transfer option
 * List of top 5 recent Transactions
 * List of recent events
@@ -92,7 +92,7 @@ Note: For testing purposes, we’ll provide you with the codes for free.
 * Transaction History Button
 * Recharge account via code option 
 
-## 2. Admin View
+### 2. Admin View
 * Transfer option
 * List of top 5 recent Transactions
 * Current Balance
@@ -102,7 +102,7 @@ Note: For testing purposes, we’ll provide you with the codes for free.
 * Number of users who rated the website
 * Average rating of the website
 
-## 3. Vendor View
+### 3. Vendor View
 * List of top 5 recent Transactions
 * Current Balance
 * Transaction History Button
