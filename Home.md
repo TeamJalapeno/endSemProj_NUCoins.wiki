@@ -20,10 +20,10 @@ b)	Your account doesn’t exist: You are asked to enter your first, last name, g
 Note: You can only have one of the three views depending on which category you belong to. For now, only a limited number of email ID’s have been added in our database for testing purposes. To check which category you belong to, please consult the list at Appendix A.
 ## 1.	Student View: 
 In this view you’ll be able to:
-a)	Send Coins to one of your NUSTIAN friends (any other student at NUST who has registered himself on NUCoins)
-b)	Send coins to a Vendor at NUST. This is only for purchasing an item from the cafeteria/shop.
-c)	You can receive NUCoins from an admin or a student. 
-d)	Buy a ticket of one of the upcoming events being shown on the “Events” Page. NUCoins will be transferred to the society/event representative and you’ll get a receipt as a proof. It will also show up in your transaction history. You can show the take a picture of that record and show it to the concerned person before entering in the event. (as a part of ticket check)
+* Send Coins to one of your NUSTIAN friends (any other student at NUST who has registered himself on NUCoins)
+* Send coins to a Vendor at NUST. This is only for purchasing an item from the cafeteria/shop.
+* You can receive NUCoins from an admin or a student. 
+* Buy a ticket of one of the upcoming events being shown on the “Events” Page. NUCoins will be transferred to the society/event representative and you’ll get a receipt as a proof. It will also show up in your transaction history. You can show the take a picture of that record and show it to the concerned person before entering in the event. (as a part of ticket check)
 e)	If you have lots of NUCoins in your account and you wish to get them converted into Cash, you can withdraw any amount you like provided that it doesn’t exceed your existing balance. You can do this on the Withdrawal page. You’ll be asked to enter your password as well the name of the beneficiary. You yourself could be the beneficiary or you could make the receipt on someone else’s name. You can use that receipt to get Cash from any exchange booth at NUST.
 Note: You won’t be provided with any cash since this system hasn’t been deployed yet.
 
