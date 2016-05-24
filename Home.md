@@ -69,7 +69,7 @@ Note: For testing purposes, we’ll provide you with the codes for free.
 
      
 
-###Transaction Rules
+##Transaction Rules
 
 ### Following are valid transactions:
 1. Student -> Student (Student to Student)
