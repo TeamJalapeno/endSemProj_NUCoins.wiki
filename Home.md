@@ -12,8 +12,7 @@ Our system asks for your email ID, after it checks it against the existing email
 Note:  Currently only a few email ID’s have been added to the system for testing. You’ll find the list at Appendix A.
 
 * Your email has been accepted: This case has the following sub-cases:
-a)	Your account exists: You have used this website before and you’re asked to enter your password. You can login after entering the correct password and pressing “login”.  
-
+a)	Your account exists: You have used this website before and you’re asked to enter your password. You can login after entering the correct password and pressing “login”.
 b)	Your account doesn’t exist: You are asked to enter your first, last name, gender as well as the password that you’d like to use in the future. After pressing “Go”, you are redirecting to your homepage and you can login next time using case a.
 
 ### What to expect after logging in?
