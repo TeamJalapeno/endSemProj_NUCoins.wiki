@@ -76,14 +76,13 @@ Note: For testing purposes, we’ll provide you with the codes for free.
 2. Admin -> Student (Admin to Student)
 3. Student-> Vendor (Student to Vendor)
 
-
- Pages 
-•	Transaction details page: Shows you your transaction history. Each transaction comprises of a Title, description, Date, Time and Amount. 
-•	Events Page: Lists all the upcoming events along with their ticket prices. Each event has a clickable link to a details page as well as a ‘Buy ticket’ button.
-•	Events Detail Page: The details page is specific to the event. 
-•	Profile Page: The input fields on first and last name are auto filled on this page. You can update your profile. You can also update your password after entering your old password.
-•	Withdrawal Page: You can withdraw a minimum of 10PKR (1PKR =NUC) by filling a small form that includes your password, amount, name of beneficiary.
-•	Homepage:
+##Site Pages
+* Transaction details page: Shows you your transaction history. Each transaction comprises of a Title, description, Date, Time and Amount. 
+* Events Page: Lists all the upcoming events along with their ticket prices. Each event has a clickable link to a details page as well as a ‘Buy ticket’ button.
+* Events Detail Page: The details page is specific to the event. 
+* Profile Page: The input fields on first and last name are auto filled on this page. You can update your profile. You can also update your password after entering your old password.
+* Withdrawal Page: You can withdraw a minimum of 10PKR (1PKR =NUC) by filling a small form that includes your password, amount, name of beneficiary.
+* Homepage:
 1.Student View
 •	Transfer option
 •	List of top 5 recent Transactions
