@@ -82,25 +82,27 @@ Note: For testing purposes, we’ll provide you with the codes for free.
 * Events Detail Page: The details page is specific to the event. 
 * Profile Page: The input fields on first and last name are auto filled on this page. You can update your profile. You can also update your password after entering your old password.
 * Withdrawal Page: You can withdraw a minimum of 10PKR (1PKR =NUC) by filling a small form that includes your password, amount, name of beneficiary.
-* Homepage:
-1.Student View
-•	Transfer option
-•	List of top 5 recent Transactions
-•	List of recent events
-•	Current Balance
-•	Transaction History Button
-•	Recharge account via code option
-2.Admin View
-•	Transfer option
-•	List of top 5 recent Transactions
-•	Current Balance
-•	Transaction History Button
-•	Recharge account via code option
-•	List of top 2 most frequent users
-•	Number of users who rated the website
-•	Average rating of the website
+* Homepage  
 
-3.Vendor View
-•	List of top 5 recent Transactions
-•	Current Balance
-•	Transaction History Button
+## 1. Student View
+* Transfer option
+* List of top 5 recent Transactions
+* List of recent events
+* Current Balance
+* Transaction History Button
+* Recharge account via code option 
+
+## 2. Admin View
+* Transfer option
+* List of top 5 recent Transactions
+* Current Balance
+* Transaction History Button
+* Recharge account via code option
+* List of top 2 most frequent users
+* Number of users who rated the website
+* Average rating of the website
+
+## 3. Vendor View
+* List of top 5 recent Transactions
+* Current Balance
+* Transaction History Button
