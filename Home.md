@@ -8,11 +8,12 @@ https://nustcoin.firebaseapp.com/
 **General Information**
 
 Our system asks for your email ID, after it checks it against the existing email ID’s in our database. You’ll fall under one of the following cases:
-•	Your email is invalid: It means that your email doesn’t exist in our database. You are not allowed to use our website because you’re not a part of NUST. 
+* Your email is invalid: It means that your email doesn’t exist in our database. You are not allowed to use our website because you’re not a part of NUST. 
 Note:  Currently only a few email ID’s have been added to the system for testing. You’ll find the list at Appendix A.
 
-•	Your email has been accepted: This case has the following sub-cases:
-a)	Your account exists: You have used this website before and you’re asked to enter your password. You can login after entering the correct password and pressing “login”.
+* Your email has been accepted: This case has the following sub-cases:
+a)	Your account exists: You have used this website before and you’re asked to enter your password. You can login after entering the correct password and pressing “login”.  
+
 b)	Your account doesn’t exist: You are asked to enter your first, last name, gender as well as the password that you’d like to use in the future. After pressing “Go”, you are redirecting to your homepage and you can login next time using case a.
 
 ### What to expect after logging in?
